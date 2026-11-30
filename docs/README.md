@@ -51,6 +51,7 @@ Find solutions to common learning difficulties and answers to frequently asked q
 
 ## Repository Structure  
 
+```
 duolingo-chess-docs/
 ├── README.md
 └── docs/
@@ -58,7 +59,7 @@ duolingo-chess-docs/
     ├── getting-started/
     ├── fundamentals/
     └── troubleshooting/
-
+```
 The repository structure will evolve as the Docusaurus website and automation capabilities are introduced.
 
 ## Doc-as-Code Workflow  
