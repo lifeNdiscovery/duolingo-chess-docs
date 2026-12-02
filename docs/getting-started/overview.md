@@ -44,4 +44,4 @@ A basic understanding of the following concepts will help:
 
 ## Next Step  
 
-Start with [Understanding the Chessboard](../fundamentals/chessboard.md).
+Start with [Understanding the Chessboard](../Fundamentals/chessboard.md).
