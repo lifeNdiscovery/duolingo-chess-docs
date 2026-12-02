@@ -35,7 +35,7 @@ The rook moves in straight lines.
 The bishop moves diagonally.  
 
 - Can move any number of unoccupied squares diagonally.  
-- Remains on the same square colour throughout the game.  
+- Remains on the same square color throughout the game.  
 
 5. **Knight**  
 

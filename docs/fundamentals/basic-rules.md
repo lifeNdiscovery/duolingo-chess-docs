@@ -63,6 +63,6 @@ A chess game can end in a draw in several ways, including:
 - The fifty-move rule.
 - Certain positions where checkmate is impossible.
 
-## Summary 
+## Summary  
 
 Understanding these rules helps beginners play legal chess and recognize important game situations.
