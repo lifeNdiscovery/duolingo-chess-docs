@@ -23,9 +23,9 @@ const sidebars = {
       type: 'category',
       label: 'Getting Started',
       items: [
-        'Getting-Started/overview',
-        'Getting-Started/navigating-chess',
-        'Getting-Started/starting-a-lesson',
+        'getting-started/overview',
+        'getting-started/navigating-chess',
+        'getting-started/starting-a-lesson',
       ],
     },
 
@@ -33,10 +33,10 @@ const sidebars = {
       type: 'category',
       label: 'Fundamentals',
       items: [
-        'Fundamentals/chessboard',
-        'Fundamentals/chess-pieces',
-        'Fundamentals/piece-movement',
-        'Fundamentals/basic-rules',
+        'fundamentals/chessboard',
+        'fundamentals/chess-pieces',
+        'fundamentals/piece-movement',
+        'fundamentals/basic-rules',
       ],
     },
 
@@ -44,8 +44,8 @@ const sidebars = {
       type: 'category',
       label: 'Troubleshooting',
       items: [
-        'Troubleshooting/common-issues',
-        'Troubleshooting/faq',
+        'troubleshooting/common-issues',
+        'troubleshooting/faq',
       ],
     },
   ],

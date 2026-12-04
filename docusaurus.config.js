@@ -105,15 +105,15 @@ const config = {
       items: [
         {
           label: 'Getting Started',
-          to: '/docs/Getting-Started/overview',
+          to: '/docs/getting-started/overview',
         },
         {
           label: 'Chess Fundamentals',
-          to: '/docs/Fundamentals/chessboard',
+          to: '/docs/fundamentals/chessboard',
         },
         {
           label: 'Troubleshooting',
-          to: '/docs/Troubleshooting/common-issues',
+          to: '/docs/troubleshooting/common-issues',
         },
       ],
     },

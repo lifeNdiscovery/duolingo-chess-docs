@@ -34,7 +34,7 @@ function Home() {
               <p>
                 Begin your chess learning journey and understand the basics.
               </p>
-              <Link to="/docs/Getting-Started/overview">
+              <Link to="/docs/getting-started/overview">
                 Start learning →
               </Link>
             </div>
@@ -44,7 +44,7 @@ function Home() {
               <p>
                 Learn about the chessboard, pieces, movements, and rules.
               </p>
-              <Link to="/docs/Fundamentals/chessboard">
+              <Link to="/docs/fundamentals/chessboard">
                 Explore fundamentals →
               </Link>
             </div>
@@ -54,7 +54,7 @@ function Home() {
               <p>
                 Find answers to common questions and learning challenges.
               </p>
-              <Link to="/docs/Troubleshooting/common-issues">
+              <Link to="/docs/troubleshooting/common-issues">
                 Find answers →
               </Link>
             </div>

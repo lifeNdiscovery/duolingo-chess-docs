@@ -60,4 +60,4 @@ Coordinates help players:
 
 ## Next Step
 
-Learn about the [Six Types of Chess Pieces](docs/Fundamentals/chess-pieces.md).
+Learn about the [Six Types of Chess Pieces](docs/fundamentals/chess-pieces.md).

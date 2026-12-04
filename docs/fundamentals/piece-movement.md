@@ -77,4 +77,4 @@ Try identifying which piece can perform each movement:
 
 ## Next Step  
 
-Review the [Basic Rules of Chess](docs/Fundamentals/basic-rules.md).
+Review the [Basic Rules of Chess](docs/fundamentals/basic-rules.md).

@@ -59,4 +59,4 @@ Beginners may encounter difficulties while learning chess. This guide explains c
 
 ## Still Need Help?  
 
-Review the [Frequently Asked Questions](docs/Troubleshooting/faq.md) or revisit the relevant topic in the Fundamentals section.
+Review the [Frequently Asked Questions](docs/troubleshooting/faq.md) or revisit the relevant topic in the Fundamentals section.

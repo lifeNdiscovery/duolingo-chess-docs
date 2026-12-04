@@ -35,4 +35,4 @@ Note: This is a general learning recommendation, not a verified description of t
 
 ## Next Step  
 
-Continue with [Starting a Chess Lesson](docs/Getting-Started/starting-a-lesson.md).
+Continue with [Starting a Chess Lesson](docs/getting-started/starting-a-lesson.md).

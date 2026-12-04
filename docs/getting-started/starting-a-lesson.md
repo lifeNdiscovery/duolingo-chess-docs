@@ -36,5 +36,5 @@ After completing a lesson, you should be able to explain the concept and apply i
 
 ## Related Topics  
 
-- [Understanding Chess Pieces](docs/Fundamentals/chess-pieces.md)
-- [Understanding Piece Movement](docs/Fundamentals/piece-movement.md)
+- [Understanding Chess Pieces](docs/fundamentals/chess-pieces.md)
+- [Understanding Piece Movement](docs/fundamentals/piece-movement.md)

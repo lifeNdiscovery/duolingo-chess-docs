@@ -40,8 +40,8 @@ Short, regular practice sessions can help reinforce what you learn. Choose a sch
 
 ## Related Topics  
 
-- [Getting Started](docs/Getting-Started/overview.md)
-- [Chessboard](docs/Fundamentals/chessboard.md)
-- [Chess Pieces](docs/Fundamentals/chess-pieces.md)
-- [Piece Movement](docs/Fundamentals/piece-movement.md)
-- [Basic Rules](docs/Fundamentals/basic-rules.md)
+- [Getting Started](docs/getting-started/overview.md)
+- [Chessboard](docs/fundamentals/chessboard.md)
+- [Chess Pieces](docs/fundamentals/chess-pieces.md)
+- [Piece Movement](docs/fundamentals/piece-movement.md)
+- [Basic Rules](docs/fundamentals/basic-rules.md)
