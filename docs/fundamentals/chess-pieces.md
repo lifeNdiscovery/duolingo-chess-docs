@@ -70,4 +70,4 @@ Except for the knight, chess pieces cannot jump over other pieces.
 
 ## Next Step  
 
-Learn how each piece moves in more detail in [Piece Movement](piece-movement.md).
+Learn how each piece moves in more detail in [Piece Movement](docs/Fundamentals/piece-movement.md).
